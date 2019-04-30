@@ -25,3 +25,7 @@
 * how to find any unknown Symbol in LateX ? easy just draw it :D   
 here 
 http://detexify.kirelabs.org/classify.html
+
+***
+* سهم دلالي
+ > \overset{\overset{e stetig}{\downarrow}}{=}
