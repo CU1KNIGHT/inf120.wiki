@@ -9,17 +9,12 @@
 
 * to make cases in equation
 
-  ` \begin{equation}    
-   \ \ a = \begin{cases}   
-
-	y=0  \ \    
-
-	y=1 \ \  
-
-
-	\end{cases}  
-
-     \end{cases}`  
+   
+`  \\ a = \begin{cases}   
+	y=0  \\    
+	y=1 \\  
+	\end{cases}`    
+ 
 
 
 * how to find any unknown Symbol in LateX ? easy just draw it :D   
