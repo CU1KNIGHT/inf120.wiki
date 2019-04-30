@@ -20,7 +20,7 @@
 	\end{cases}  
 
      \end{cases}`
-
+\\
 * how to find any unknown Symbol in LateX ? easy just draw it :D 
 here 
 http://detexify.kirelabs.org/classify.html
