@@ -16,6 +16,10 @@
 
 	y=1 \ \  
 
+* how to find any unknown Symbol in LateX ? easy just draw it :D 
+here 
+http://detexify.kirelabs.org/classify.html
+
 	\end{cases}  
 
      \end{cases}`
