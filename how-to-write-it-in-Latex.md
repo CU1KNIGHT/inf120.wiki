@@ -24,3 +24,10 @@ http://detexify.kirelabs.org/classify.html
 ***
 * سهم دلالي
  > \overset{\overset{e stetig}{\downarrow}}{=}
+  
+***
+* add plot
+ > \begin{tikzpicture}   
+  \begin{axis}  
+  \end{axis}  
+\end{tikzpicture}  
