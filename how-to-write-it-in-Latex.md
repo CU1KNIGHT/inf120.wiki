@@ -31,3 +31,19 @@ http://detexify.kirelabs.org/classify.html
   \begin{axis}  
   \end{axis}  
 \end{tikzpicture}  
+***
+Math mode
+The following commands may be used only in math mode to produce accents;
+
+\hat{o} (circumflex): enter image description here
+\widehat{oo} (wide version of \hat over several letters): enter image description here
+\check{o} (vee or check): enter image description here
+\tilde{o} (tilde) enter image description here
+\widetilde{oo} (wide tilde) enter image description here
+\acute{o} (acute accent): enter image description here
+\grave{o} (grave accent): enter image description here
+\dot{o} (dot over the letter): enter image description here
+\ddot{o} (two dots over the letter): enter image description here
+\breve{o} (breve): enter image description here
+\bar{o} (macron): enter image description here
+\vec{o} (vector (arrow) over the letter): enter image description here
