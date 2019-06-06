@@ -35,7 +35,7 @@ http://detexify.kirelabs.org/classify.html
 Math mode
 The following commands may be used only in math mode to produce accents;
 
-\hat{o} (circumflex): enter image description here
+> \hat{o} (circumflex): enter image description here
 \widehat{oo} (wide version of \hat over several letters): enter image description here
 \check{o} (vee or check): enter image description here
 \tilde{o} (tilde) enter image description here
