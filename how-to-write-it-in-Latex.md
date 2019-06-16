@@ -47,3 +47,7 @@ The following commands may be used only in math mode to produce accents;
 > \breve{o} (breve): enter image description here  
 > \bar{o} (macron): enter image description here  
 > \vec{o} (vector (arrow) over the letter): enter image description here  
+***
+writing a lim with two lines under it  
+\lim_{\substack{x \to x_0 \\ x > x_0}}{f(x)}  
+\sum_{\substack{x \to x_0 \\ x > x_0}}{f(x)}  
